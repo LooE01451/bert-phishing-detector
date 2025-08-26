@@ -1,0 +1,5 @@
+# Ignore dataset and checkpoints
+datasets/
+checkpoints/
+*.pt
+*.h5
